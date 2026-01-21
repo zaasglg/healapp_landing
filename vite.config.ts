@@ -22,6 +22,15 @@ export default defineConfig({
       },
     },
   },
+  server: {
+    proxy: {
+      '/api': {
+        target: 'https://api.sistemizdorovya.ru',
+        changeOrigin: true,
+        secure: false,
+      },
+    },
+  },
   // Для деплоя на поддомен или в подпапку, раскомментируйте:
   // base: '/your-subfolder/',
 })

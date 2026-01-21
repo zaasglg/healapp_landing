@@ -1,2 +1,4 @@
 // Страницы приложения
-export { LandingPage } from './LandingPage'
+export * from "./LandingPage";
+export * from "./PrivacyPolicyPage";
+export * from "./UserAgreementPage";
